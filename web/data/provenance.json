@@ -2,7 +2,7 @@
   "cities": {
     "75056": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:09:22.44712+00:00",
+        "updated_at": "2026-12-21T11:50:34.966575+00:00",
         "latitude": 48.859,
         "longitude": 2.347,
         "avg_price_m2": 9655.17,
@@ -14,10 +14,10 @@
         "poi_supermarket": 507,
         "poi_pharmacy": 870,
         "poi_school": 1265,
-        "poi_restaurant": 9159,
+        "poi_restaurant": 9161,
         "poi_hospital": 76
       },
-      "collected_at": "2026-12-20T10:09:22.447120+00:00",
+      "collected_at": "2026-12-21T11:50:34.966575+00:00",
       "geocoding": {
         "label": "Paris",
         "latitude": 48.859,
@@ -51,15 +51,15 @@
           "supermarket": 507,
           "pharmacy": 870,
           "school": 1265,
-          "restaurant": 9159,
+          "restaurant": 9161,
           "hospital": 76
         },
         "relation_id": 7444,
         "area_id": 3600007444,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/7444",
-        "collected_at": "2026-12-20T10:09:19.893945+00:00",
-        "source_timestamp": "2026-12-20T10:07:26Z",
+        "collected_at": "2026-12-21T11:50:31.586111+00:00",
+        "source_timestamp": "2026-12-21T11:47:36Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -88,7 +88,7 @@
     },
     "13055": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:09:34.413094+00:00",
+        "updated_at": "2026-12-21T11:50:50.718834+00:00",
         "latitude": 43.282,
         "longitude": 5.405,
         "avg_price_m2": 3367.14,
@@ -103,7 +103,7 @@
         "poi_restaurant": 1174,
         "poi_hospital": 33
       },
-      "collected_at": "2026-12-20T10:09:34.413094+00:00",
+      "collected_at": "2026-12-21T11:50:50.718834+00:00",
       "geocoding": {
         "label": "Marseille",
         "latitude": 43.282,
@@ -162,7 +162,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:09:31.841017+00:00"
+        "last_attempt_at": "2026-12-21T11:50:47.797153+00:00"
       },
       "dvf": {
         "commune": "Marseille",
@@ -190,7 +190,7 @@
     },
     "69123": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:09:57.986419+00:00",
+        "updated_at": "2026-12-21T11:51:03.320741+00:00",
         "latitude": 45.758,
         "longitude": 4.835,
         "avg_price_m2": 4689.66,
@@ -205,7 +205,7 @@
         "poi_restaurant": 1608,
         "poi_hospital": 17
       },
-      "collected_at": "2026-12-20T10:09:57.986419+00:00",
+      "collected_at": "2026-12-21T11:51:03.320741+00:00",
       "geocoding": {
         "label": "Lyon",
         "latitude": 45.758,
@@ -263,7 +263,10 @@
         "source": "https://www.openstreetmap.org/relation/120965",
         "collected_at": "2026-12-20T10:09:55.485130+00:00",
         "source_timestamp": "2026-12-20T10:08:26Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:51:00.393614+00:00"
       },
       "dvf": {
         "commune": "Lyon",
@@ -291,7 +294,7 @@
     },
     "31555": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:10:08.397085+00:00",
+        "updated_at": "2026-12-21T11:51:15.855994+00:00",
         "latitude": 43.604082,
         "longitude": 1.433805,
         "avg_price_m2": 3928.41,
@@ -306,7 +309,7 @@
         "poi_restaurant": 876,
         "poi_hospital": 23
       },
-      "collected_at": "2026-12-20T10:10:08.397085+00:00",
+      "collected_at": "2026-12-21T11:51:15.855994+00:00",
       "geocoding": {
         "label": "Toulouse",
         "latitude": 43.604082,
@@ -356,7 +359,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:10:05.888124+00:00"
+        "last_attempt_at": "2026-12-21T11:51:13.054025+00:00"
       },
       "dvf": {
         "commune": "Toulouse",
@@ -384,7 +387,7 @@
     },
     "06088": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:10:17.881422+00:00",
+        "updated_at": "2026-12-21T11:51:36.001365+00:00",
         "latitude": 43.71273,
         "longitude": 7.255313,
         "avg_price_m2": 5130.43,
@@ -399,7 +402,7 @@
         "poi_restaurant": 789,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-20T10:10:17.881422+00:00",
+      "collected_at": "2026-12-21T11:51:36.001365+00:00",
       "geocoding": {
         "label": "Nice",
         "latitude": 43.71273,
@@ -453,12 +456,9 @@
         "area_id": 3600170100,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/170100",
-        "collected_at": "2026-12-17T11:00:00.525246+00:00",
-        "source_timestamp": "2026-12-17T10:58:17Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:10:15.078108+00:00"
+        "collected_at": "2026-12-21T11:51:33.009139+00:00",
+        "source_timestamp": "2026-12-21T11:49:41Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Nice",
@@ -486,7 +486,7 @@
     },
     "44109": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:10:40.881025+00:00",
+        "updated_at": "2026-12-21T11:51:57.759836+00:00",
         "latitude": 47.239367,
         "longitude": -1.555335,
         "avg_price_m2": 3812.17,
@@ -501,7 +501,7 @@
         "poi_restaurant": 572,
         "poi_hospital": 11
       },
-      "collected_at": "2026-12-20T10:10:40.881025+00:00",
+      "collected_at": "2026-12-21T11:51:57.759836+00:00",
       "geocoding": {
         "label": "Nantes",
         "latitude": 47.239367,
@@ -562,8 +562,8 @@
         "area_id": 3600059874,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/59874",
-        "collected_at": "2026-12-20T10:10:38.497007+00:00",
-        "source_timestamp": "2026-12-20T10:09:24Z",
+        "collected_at": "2026-12-21T11:51:54.924985+00:00",
+        "source_timestamp": "2026-12-21T11:49:41Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -592,7 +592,7 @@
     },
     "67482": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:10:58.427254+00:00",
+        "updated_at": "2026-12-21T11:52:22.117811+00:00",
         "latitude": 48.579831,
         "longitude": 7.761454,
         "avg_price_m2": null,
@@ -607,7 +607,7 @@
         "poi_restaurant": 663,
         "poi_hospital": 15
       },
-      "collected_at": "2026-12-20T10:10:58.427254+00:00",
+      "collected_at": "2026-12-21T11:52:22.117811+00:00",
       "geocoding": {
         "label": "Strasbourg",
         "latitude": 48.579831,
@@ -661,15 +661,15 @@
         "area_id": 3600071033,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/71033",
-        "collected_at": "2026-12-20T10:10:58.426307+00:00",
-        "source_timestamp": "2026-12-20T10:09:24Z",
+        "collected_at": "2026-12-21T11:52:22.116915+00:00",
+        "source_timestamp": "2026-12-21T11:49:41Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": null
     },
     "34172": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:11:08.469709+00:00",
+        "updated_at": "2026-12-21T11:52:34.138196+00:00",
         "latitude": 43.610476,
         "longitude": 3.87048,
         "avg_price_m2": 3620.69,
@@ -684,7 +684,7 @@
         "poi_restaurant": 627,
         "poi_hospital": 19
       },
-      "collected_at": "2026-12-20T10:11:08.469709+00:00",
+      "collected_at": "2026-12-21T11:52:34.138196+00:00",
       "geocoding": {
         "label": "Montpellier",
         "latitude": 43.610476,
@@ -740,7 +740,7 @@
         "api_endpoint": "https://overpass.private.coffee/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:11:06.017751+00:00"
+        "last_attempt_at": "2026-12-21T11:52:31.175097+00:00"
       },
       "dvf": {
         "commune": "Montpellier",
@@ -768,7 +768,7 @@
     },
     "33063": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:11:30.787526+00:00",
+        "updated_at": "2026-12-21T11:52:55.170249+00:00",
         "latitude": 44.851939,
         "longitude": -0.587877,
         "avg_price_m2": 4500,
@@ -780,10 +780,10 @@
         "poi_supermarket": 56,
         "poi_pharmacy": 103,
         "poi_school": 225,
-        "poi_restaurant": 841,
+        "poi_restaurant": 840,
         "poi_hospital": 12
       },
-      "collected_at": "2026-12-20T10:11:30.787526+00:00",
+      "collected_at": "2026-12-21T11:52:55.170249+00:00",
       "geocoding": {
         "label": "Bordeaux",
         "latitude": 44.851939,
@@ -822,15 +822,15 @@
           "supermarket": 56,
           "pharmacy": 103,
           "school": 225,
-          "restaurant": 841,
+          "restaurant": 840,
           "hospital": 12
         },
         "relation_id": 105270,
         "area_id": 3600105270,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/105270",
-        "collected_at": "2026-12-20T10:11:28.008286+00:00",
-        "source_timestamp": "2026-12-20T10:10:26Z",
+        "collected_at": "2026-12-21T11:52:51.990177+00:00",
+        "source_timestamp": "2026-12-21T11:50:49Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -859,7 +859,7 @@
     },
     "59350": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:11:52.10136+00:00",
+        "updated_at": "2026-12-21T11:53:07.910993+00:00",
         "latitude": 50.630951,
         "longitude": 3.045391,
         "avg_price_m2": 3524.03,
@@ -874,7 +874,7 @@
         "poi_restaurant": 576,
         "poi_hospital": 22
       },
-      "collected_at": "2026-12-20T10:11:52.101360+00:00",
+      "collected_at": "2026-12-21T11:53:07.910993+00:00",
       "geocoding": {
         "label": "Lille",
         "latitude": 50.630951,
@@ -921,7 +921,10 @@
         "source": "https://www.openstreetmap.org/relation/58404",
         "collected_at": "2026-12-20T10:11:49.231935+00:00",
         "source_timestamp": "2026-12-20T10:10:26Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:53:04.755323+00:00"
       },
       "dvf": {
         "commune": "Lille",
@@ -949,7 +952,7 @@
     },
     "83137": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:12:00.978277+00:00",
+        "updated_at": "2026-12-21T11:53:29.339272+00:00",
         "latitude": 43.136696,
         "longitude": 5.933796,
         "avg_price_m2": 2950,
@@ -964,7 +967,7 @@
         "poi_restaurant": 208,
         "poi_hospital": 7
       },
-      "collected_at": "2026-12-20T10:12:00.978277+00:00",
+      "collected_at": "2026-12-21T11:53:29.339272+00:00",
       "geocoding": {
         "label": "Toulon",
         "latitude": 43.136696,
@@ -1018,12 +1021,9 @@
         "area_id": 3600035280,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/35280",
-        "collected_at": "2026-12-19T10:06:19.256054+00:00",
-        "source_timestamp": "2026-12-19T10:03:51Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:11:58.621754+00:00"
+        "collected_at": "2026-12-21T11:53:26.517567+00:00",
+        "source_timestamp": "2026-12-21T11:50:49Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Toulon",
@@ -1051,7 +1051,7 @@
     },
     "29019": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:12:09.560737+00:00",
+        "updated_at": "2026-12-21T11:53:48.790367+00:00",
         "latitude": 48.406145,
         "longitude": -4.497735,
         "avg_price_m2": 2470,
@@ -1066,7 +1066,7 @@
         "poi_restaurant": 207,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-20T10:12:09.560737+00:00",
+      "collected_at": "2026-12-21T11:53:48.790367+00:00",
       "geocoding": {
         "label": "Brest",
         "latitude": 48.406145,
@@ -1116,12 +1116,9 @@
         "area_id": 3601076124,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/1076124",
-        "collected_at": "2026-12-19T10:06:38.357034+00:00",
-        "source_timestamp": "2026-12-19T10:04:51Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:12:07.296224+00:00"
+        "collected_at": "2026-12-21T11:53:46.168876+00:00",
+        "source_timestamp": "2026-12-21T11:51:51Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Brest",
@@ -1149,22 +1146,22 @@
     },
     "35238": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:12:26.55687+00:00",
+        "updated_at": "2026-12-21T11:54:13.585745+00:00",
         "latitude": 48.110899,
         "longitude": -1.68365,
         "avg_price_m2": 4411.76,
         "total_transactions": 667,
         "risks_count": 6,
         "air_quality_score": null,
-        "poi_sport": 37,
-        "poi_park": 157,
-        "poi_supermarket": 35,
-        "poi_pharmacy": 56,
-        "poi_school": 180,
-        "poi_restaurant": 369,
-        "poi_hospital": 15
+        "poi_sport": 39,
+        "poi_park": 151,
+        "poi_supermarket": 36,
+        "poi_pharmacy": 57,
+        "poi_school": 173,
+        "poi_restaurant": 377,
+        "poi_hospital": 14
       },
-      "collected_at": "2026-12-20T10:12:26.556870+00:00",
+      "collected_at": "2026-12-21T11:54:13.585745+00:00",
       "geocoding": {
         "label": "Rennes",
         "latitude": 48.110899,
@@ -1197,21 +1194,21 @@
         "insee_code": "35238",
         "scope_label": "Rennes",
         "counts": {
-          "sport": 37,
-          "park": 157,
-          "supermarket": 35,
-          "pharmacy": 56,
-          "school": 180,
-          "restaurant": 369,
-          "hospital": 15
+          "sport": 39,
+          "park": 151,
+          "supermarket": 36,
+          "pharmacy": 57,
+          "school": 173,
+          "restaurant": 377,
+          "hospital": 14
         },
         "relation_id": 54517,
         "area_id": 3600054517,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/54517",
-        "collected_at": "2026-12-20T10:12:24.485046+00:00",
-        "source_timestamp": "2026-12-20T10:11:26Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "collected_at": "2026-12-21T11:54:11.021000+00:00",
+        "source_timestamp": "2026-07-28T02:16:18Z",
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
         "commune": "Rennes",
@@ -1239,7 +1236,7 @@
     },
     "14118": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:12:42.601955+00:00",
+        "updated_at": "2026-12-21T11:54:23.701266+00:00",
         "latitude": 49.184316,
         "longitude": -0.37193,
         "avg_price_m2": 3529.41,
@@ -1254,7 +1251,7 @@
         "poi_restaurant": 248,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-20T10:12:42.601955+00:00",
+      "collected_at": "2026-12-21T11:54:23.701266+00:00",
       "geocoding": {
         "label": "Caen",
         "latitude": 49.184316,
@@ -1302,7 +1299,10 @@
         "source": "https://www.openstreetmap.org/relation/149197",
         "collected_at": "2026-12-20T10:12:40.368874+00:00",
         "source_timestamp": "2026-12-20T10:11:26Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:54:21.338099+00:00"
       },
       "dvf": {
         "commune": "Caen",
@@ -1330,7 +1330,7 @@
     },
     "76540": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:13:00.484826+00:00",
+        "updated_at": "2026-12-21T11:54:42.775747+00:00",
         "latitude": 49.440051,
         "longitude": 1.093912,
         "avg_price_m2": 2893.75,
@@ -1345,7 +1345,7 @@
         "poi_restaurant": 290,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-20T10:13:00.484826+00:00",
+      "collected_at": "2026-12-21T11:54:42.775747+00:00",
       "geocoding": {
         "label": "Rouen",
         "latitude": 49.440051,
@@ -1400,8 +1400,8 @@
         "area_id": 3600075628,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/75628",
-        "collected_at": "2026-12-20T10:12:57.383108+00:00",
-        "source_timestamp": "2026-12-20T10:11:26Z",
+        "collected_at": "2026-12-21T11:54:40.293055+00:00",
+        "source_timestamp": "2026-12-21T11:52:51Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -1430,7 +1430,7 @@
     },
     "49007": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:13:08.887277+00:00",
+        "updated_at": "2026-12-21T11:55:02.311912+00:00",
         "latitude": 47.467471,
         "longitude": -0.561615,
         "avg_price_m2": 3529.41,
@@ -1445,7 +1445,7 @@
         "poi_restaurant": 264,
         "poi_hospital": 6
       },
-      "collected_at": "2026-12-20T10:13:08.887277+00:00",
+      "collected_at": "2026-12-21T11:55:02.311912+00:00",
       "geocoding": {
         "label": "Angers",
         "latitude": 47.467471,
@@ -1500,12 +1500,9 @@
         "area_id": 3600178351,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/178351",
-        "collected_at": "2026-12-19T10:07:42.551848+00:00",
-        "source_timestamp": "2026-12-19T10:05:51Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:13:06.775747+00:00"
+        "collected_at": "2026-12-21T11:54:59.621474+00:00",
+        "source_timestamp": "2026-12-21T11:52:51Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Angers",
@@ -1533,7 +1530,7 @@
     },
     "37261": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:13:17.16265+00:00",
+        "updated_at": "2026-12-21T11:55:13.585636+00:00",
         "latitude": 47.395476,
         "longitude": 0.695848,
         "avg_price_m2": 3107.14,
@@ -1548,7 +1545,7 @@
         "poi_restaurant": 257,
         "poi_hospital": 3
       },
-      "collected_at": "2026-12-20T10:13:17.162650+00:00",
+      "collected_at": "2026-12-21T11:55:13.585636+00:00",
       "geocoding": {
         "label": "Tours",
         "latitude": 47.395476,
@@ -1595,7 +1592,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:13:15.421172+00:00"
+        "last_attempt_at": "2026-12-21T11:55:11.214064+00:00"
       },
       "dvf": {
         "commune": "Tours",
@@ -1623,7 +1620,7 @@
     },
     "21231": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:13:25.534984+00:00",
+        "updated_at": "2026-12-21T11:55:25.12203+00:00",
         "latitude": 47.331953,
         "longitude": 5.033601,
         "avg_price_m2": 3076.92,
@@ -1638,7 +1635,7 @@
         "poi_restaurant": 313,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-20T10:13:25.534984+00:00",
+      "collected_at": "2026-12-21T11:55:25.122030+00:00",
       "geocoding": {
         "label": "Dijon",
         "latitude": 47.331953,
@@ -1694,7 +1691,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:13:23.919711+00:00"
+        "last_attempt_at": "2026-12-21T11:55:22.941291+00:00"
       },
       "dvf": {
         "commune": "Dijon",
@@ -1722,7 +1719,7 @@
     },
     "63113": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:13:45.299345+00:00",
+        "updated_at": "2026-12-21T11:55:35.770127+00:00",
         "latitude": 45.786671,
         "longitude": 3.107055,
         "avg_price_m2": 2432.58,
@@ -1737,7 +1734,7 @@
         "poi_restaurant": 295,
         "poi_hospital": 6
       },
-      "collected_at": "2026-12-20T10:13:45.299345+00:00",
+      "collected_at": "2026-12-21T11:55:35.770127+00:00",
       "geocoding": {
         "label": "Clermont-Ferrand",
         "latitude": 45.786671,
@@ -1794,7 +1791,10 @@
         "source": "https://www.openstreetmap.org/relation/110866",
         "collected_at": "2026-12-20T10:13:43.362805+00:00",
         "source_timestamp": "2026-12-20T10:12:27Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:55:33.402625+00:00"
       },
       "dvf": {
         "commune": "Clermont-Ferrand",
@@ -1822,7 +1822,7 @@
     },
     "38185": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:14:03.051922+00:00",
+        "updated_at": "2026-12-21T11:55:56.450465+00:00",
         "latitude": 45.182828,
         "longitude": 5.724301,
         "avg_price_m2": 2800,
@@ -1837,7 +1837,7 @@
         "poi_restaurant": 427,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-20T10:14:03.051922+00:00",
+      "collected_at": "2026-12-21T11:55:56.450465+00:00",
       "geocoding": {
         "label": "Grenoble",
         "latitude": 45.182828,
@@ -1888,8 +1888,8 @@
         "area_id": 3600080348,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/80348",
-        "collected_at": "2026-12-20T10:14:00.976086+00:00",
-        "source_timestamp": "2026-12-20T10:12:27Z",
+        "collected_at": "2026-12-21T11:55:53.808596+00:00",
+        "source_timestamp": "2026-12-21T11:53:50Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -1918,7 +1918,7 @@
     },
     "06029": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:14:24.814502+00:00",
+        "updated_at": "2026-12-21T11:56:04.88999+00:00",
         "latitude": 43.555468,
         "longitude": 7.004585,
         "avg_price_m2": 5756.8,
@@ -1933,7 +1933,7 @@
         "poi_restaurant": 252,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-20T10:14:24.814502+00:00",
+      "collected_at": "2026-12-21T11:56:04.889990+00:00",
       "geocoding": {
         "label": "Cannes",
         "latitude": 43.555468,
@@ -1987,7 +1987,10 @@
         "source": "https://www.openstreetmap.org/relation/91734",
         "collected_at": "2026-12-20T10:14:24.714881+00:00",
         "source_timestamp": "2026-12-20T10:12:27Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:56:04.811275+00:00"
       },
       "dvf": {
         "commune": "Cannes",
@@ -2015,7 +2018,7 @@
     },
     "87085": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:14:43.330462+00:00",
+        "updated_at": "2026-12-21T11:56:14.920619+00:00",
         "latitude": 45.856159,
         "longitude": 1.221254,
         "avg_price_m2": 1721.96,
@@ -2030,7 +2033,7 @@
         "poi_restaurant": 246,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-20T10:14:43.330462+00:00",
+      "collected_at": "2026-12-21T11:56:14.920619+00:00",
       "geocoding": {
         "label": "Limoges",
         "latitude": 45.856159,
@@ -2084,7 +2087,10 @@
         "source": "https://www.openstreetmap.org/relation/114172",
         "collected_at": "2026-12-20T10:14:41.355151+00:00",
         "source_timestamp": "2026-12-20T10:13:28Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:56:12.734544+00:00"
       },
       "dvf": {
         "commune": "Limoges",
@@ -2112,7 +2118,7 @@
     },
     "86194": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:15:02.832+00:00",
+        "updated_at": "2026-12-21T11:56:35.116237+00:00",
         "latitude": 46.586578,
         "longitude": 0.35668,
         "avg_price_m2": 2125,
@@ -2127,7 +2133,7 @@
         "poi_restaurant": 134,
         "poi_hospital": 5
       },
-      "collected_at": "2026-12-20T10:15:02.832000+00:00",
+      "collected_at": "2026-12-21T11:56:35.116237+00:00",
       "geocoding": {
         "label": "Poitiers",
         "latitude": 46.586578,
@@ -2174,8 +2180,8 @@
         "area_id": 3600132348,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/132348",
-        "collected_at": "2026-12-20T10:15:01.194095+00:00",
-        "source_timestamp": "2026-12-20T10:13:28Z",
+        "collected_at": "2026-12-21T11:56:33.006780+00:00",
+        "source_timestamp": "2026-12-21T11:54:51Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2204,7 +2210,7 @@
     },
     "72181": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:15:10.988909+00:00",
+        "updated_at": "2026-12-21T11:56:54.802575+00:00",
         "latitude": 47.993335,
         "longitude": 0.191169,
         "avg_price_m2": 2217.82,
@@ -2219,7 +2225,7 @@
         "poi_restaurant": 168,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-20T10:15:10.988909+00:00",
+      "collected_at": "2026-12-21T11:56:54.802575+00:00",
       "geocoding": {
         "label": "Le Mans",
         "latitude": 47.993335,
@@ -2268,12 +2274,9 @@
         "area_id": 3600107435,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/107435",
-        "collected_at": "2026-12-19T10:10:00.045985+00:00",
-        "source_timestamp": "2026-12-19T10:07:51Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:15:09.204335+00:00"
+        "collected_at": "2026-12-21T11:56:52.505349+00:00",
+        "source_timestamp": "2026-12-21T11:54:51Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Le Mans",
@@ -2301,7 +2304,7 @@
     },
     "42218": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:15:32.818943+00:00",
+        "updated_at": "2026-12-21T11:57:05.251075+00:00",
         "latitude": 45.430195,
         "longitude": 4.370045,
         "avg_price_m2": 1414.28,
@@ -2316,7 +2319,7 @@
         "poi_restaurant": 192,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-20T10:15:32.818943+00:00",
+      "collected_at": "2026-12-21T11:57:05.251075+00:00",
       "geocoding": {
         "label": "Saint-Étienne",
         "latitude": 45.430195,
@@ -2376,7 +2379,10 @@
         "source": "https://www.openstreetmap.org/relation/117905",
         "collected_at": "2026-12-20T10:15:30.997898+00:00",
         "source_timestamp": "2026-12-20T10:14:27Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:57:02.832455+00:00"
       },
       "dvf": {
         "commune": "Saint-Étienne",
@@ -2404,7 +2410,7 @@
     },
     "51454": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:15:48.548522+00:00",
+        "updated_at": "2026-12-21T11:57:26.230231+00:00",
         "latitude": 49.250948,
         "longitude": 4.055595,
         "avg_price_m2": 2787.74,
@@ -2419,7 +2425,7 @@
         "poi_restaurant": 241,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-20T10:15:48.548522+00:00",
+      "collected_at": "2026-12-21T11:57:26.230231+00:00",
       "geocoding": {
         "label": "Reims",
         "latitude": 49.250948,
@@ -2464,8 +2470,8 @@
         "area_id": 3600036458,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/36458",
-        "collected_at": "2026-12-20T10:15:46.930901+00:00",
-        "source_timestamp": "2026-12-20T10:14:27Z",
+        "collected_at": "2026-12-21T11:57:24.156798+00:00",
+        "source_timestamp": "2026-12-21T11:54:51Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2494,7 +2500,7 @@
     },
     "54395": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:15:57.426447+00:00",
+        "updated_at": "2026-12-21T11:57:36.708467+00:00",
         "latitude": 48.688135,
         "longitude": 6.171263,
         "avg_price_m2": 2400,
@@ -2509,7 +2515,7 @@
         "poi_restaurant": 255,
         "poi_hospital": 12
       },
-      "collected_at": "2026-12-20T10:15:57.426447+00:00",
+      "collected_at": "2026-12-21T11:57:36.708467+00:00",
       "geocoding": {
         "label": "Nancy",
         "latitude": 48.688135,
@@ -2559,7 +2565,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:15:55.675728+00:00"
+        "last_attempt_at": "2026-12-21T11:57:34.509855+00:00"
       },
       "dvf": {
         "commune": "Nancy",
@@ -2587,7 +2593,7 @@
     },
     "17300": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:16:07.401351+00:00",
+        "updated_at": "2026-12-21T11:57:54.50061+00:00",
         "latitude": 46.157457,
         "longitude": -1.170642,
         "avg_price_m2": 4683.33,
@@ -2598,11 +2604,11 @@
         "poi_park": 74,
         "poi_supermarket": 18,
         "poi_pharmacy": 29,
-        "poi_school": 65,
-        "poi_restaurant": 253,
+        "poi_school": 66,
+        "poi_restaurant": 260,
         "poi_hospital": 5
       },
-      "collected_at": "2026-12-20T10:16:07.401351+00:00",
+      "collected_at": "2026-12-21T11:57:54.500610+00:00",
       "geocoding": {
         "label": "La Rochelle",
         "latitude": 46.157457,
@@ -2641,17 +2647,17 @@
           "park": 74,
           "supermarket": 18,
           "pharmacy": 29,
-          "school": 65,
-          "restaurant": 253,
+          "school": 66,
+          "restaurant": 260,
           "hospital": 5
         },
         "relation_id": 117858,
         "area_id": 3600117858,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/117858",
-        "collected_at": "2026-12-20T10:16:05.408311+00:00",
-        "source_timestamp": "2026-06-01T08:52:28Z",
-        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
+        "collected_at": "2026-12-21T11:57:51.962810+00:00",
+        "source_timestamp": "2026-12-21T11:55:55Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "La Rochelle",
@@ -2679,7 +2685,7 @@
     },
     "25056": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:16:19.957877+00:00",
+        "updated_at": "2026-12-21T11:58:15.805681+00:00",
         "latitude": 47.251938,
         "longitude": 6.001699,
         "avg_price_m2": 2393.94,
@@ -2694,7 +2700,7 @@
         "poi_restaurant": 176,
         "poi_hospital": 10
       },
-      "collected_at": "2026-12-20T10:16:19.957877+00:00",
+      "collected_at": "2026-12-21T11:58:15.805681+00:00",
       "geocoding": {
         "label": "Besançon",
         "latitude": 47.251938,
@@ -2739,8 +2745,8 @@
         "area_id": 3600103599,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/103599",
-        "collected_at": "2026-12-20T10:16:18.372004+00:00",
-        "source_timestamp": "2026-12-20T10:14:27Z",
+        "collected_at": "2026-12-21T11:58:13.670313+00:00",
+        "source_timestamp": "2026-12-21T11:55:55Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2769,7 +2775,7 @@
     },
     "45234": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:16:36.810679+00:00",
+        "updated_at": "2026-12-21T11:58:41.865262+00:00",
         "latitude": 47.873569,
         "longitude": 1.911358,
         "avg_price_m2": 2694.44,
@@ -2784,7 +2790,7 @@
         "poi_restaurant": 155,
         "poi_hospital": 2
       },
-      "collected_at": "2026-12-20T10:16:36.810679+00:00",
+      "collected_at": "2026-12-21T11:58:41.865262+00:00",
       "geocoding": {
         "label": "Orléans",
         "latitude": 47.873569,
@@ -2829,8 +2835,8 @@
         "area_id": 3600147559,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/147559",
-        "collected_at": "2026-12-20T10:16:34.924947+00:00",
-        "source_timestamp": "2026-12-20T10:15:28Z",
+        "collected_at": "2026-12-21T11:58:34.251196+00:00",
+        "source_timestamp": "2026-12-21T11:56:58Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2859,7 +2865,7 @@
     },
     "66136": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:16:51.692635+00:00",
+        "updated_at": "2026-12-21T11:58:51.181209+00:00",
         "latitude": 42.701507,
         "longitude": 2.902811,
         "avg_price_m2": 1900.5,
@@ -2874,7 +2880,7 @@
         "poi_restaurant": 206,
         "poi_hospital": 10
       },
-      "collected_at": "2026-12-20T10:16:51.692635+00:00",
+      "collected_at": "2026-12-21T11:58:51.181209+00:00",
       "geocoding": {
         "label": "Perpignan",
         "latitude": 42.701507,
@@ -2923,7 +2929,10 @@
         "source": "https://www.openstreetmap.org/relation/18000",
         "collected_at": "2026-12-20T10:16:50.060424+00:00",
         "source_timestamp": "2026-12-20T10:15:28Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:58:48.930031+00:00"
       },
       "dvf": {
         "commune": "Perpignan",
@@ -2951,7 +2960,7 @@
     },
     "84007": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:17:10.243731+00:00",
+        "updated_at": "2026-12-21T11:59:14.056165+00:00",
         "latitude": 43.936345,
         "longitude": 4.848861,
         "avg_price_m2": 2532.47,
@@ -2966,7 +2975,7 @@
         "poi_restaurant": 283,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-20T10:17:10.243731+00:00",
+      "collected_at": "2026-12-21T11:59:14.056165+00:00",
       "geocoding": {
         "label": "Avignon",
         "latitude": 43.936345,
@@ -3016,8 +3025,8 @@
         "area_id": 3600102478,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/102478",
-        "collected_at": "2026-12-20T10:17:08.217817+00:00",
-        "source_timestamp": "2026-12-20T10:15:28Z",
+        "collected_at": "2026-12-21T11:59:11.867592+00:00",
+        "source_timestamp": "2026-12-21T11:56:58Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -3046,7 +3055,7 @@
     },
     "64445": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:17:18.421983+00:00",
+        "updated_at": "2026-12-21T11:59:24.531152+00:00",
         "latitude": 43.316034,
         "longitude": -0.343106,
         "avg_price_m2": 2310.89,
@@ -3061,7 +3070,7 @@
         "poi_restaurant": 155,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-20T10:17:18.421983+00:00",
+      "collected_at": "2026-12-21T11:59:24.531152+00:00",
       "geocoding": {
         "label": "Pau",
         "latitude": 43.316034,
@@ -3110,7 +3119,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-20T10:17:16.641934+00:00"
+        "last_attempt_at": "2026-12-21T11:59:22.141078+00:00"
       },
       "dvf": {
         "commune": "Pau",
@@ -3138,7 +3147,7 @@
     },
     "64102": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:17:32.141427+00:00",
+        "updated_at": "2026-12-21T11:59:41.103778+00:00",
         "latitude": 43.488544,
         "longitude": -1.466564,
         "avg_price_m2": 3789.6,
@@ -3153,7 +3162,7 @@
         "poi_restaurant": 132,
         "poi_hospital": 7
       },
-      "collected_at": "2026-12-20T10:17:32.141427+00:00",
+      "collected_at": "2026-12-21T11:59:41.103778+00:00",
       "geocoding": {
         "label": "Bayonne",
         "latitude": 43.488544,
@@ -3197,8 +3206,8 @@
         "area_id": 3600166713,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/166713",
-        "collected_at": "2026-12-20T10:17:32.094141+00:00",
-        "source_timestamp": "2026-12-20T10:16:29Z",
+        "collected_at": "2026-12-21T11:59:41.067193+00:00",
+        "source_timestamp": "2026-12-21T11:58:02Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -3227,7 +3236,7 @@
     },
     "74010": {
       "snapshot": {
-        "updated_at": "2026-12-20T10:17:47.63244+00:00",
+        "updated_at": "2026-12-21T11:59:50.989022+00:00",
         "latitude": 45.901584,
         "longitude": 6.125296,
         "avg_price_m2": 5484.69,
@@ -3242,7 +3251,7 @@
         "poi_restaurant": 296,
         "poi_hospital": 2
       },
-      "collected_at": "2026-12-20T10:17:47.632440+00:00",
+      "collected_at": "2026-12-21T11:59:50.989022+00:00",
       "geocoding": {
         "label": "Annecy",
         "latitude": 45.901584,
@@ -3297,7 +3306,10 @@
         "source": "https://www.openstreetmap.org/relation/6791758",
         "collected_at": "2026-12-20T10:17:45.479637+00:00",
         "source_timestamp": "2026-12-20T10:16:29Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-21T11:59:48.289512+00:00"
       },
       "dvf": {
         "commune": "Annecy",
