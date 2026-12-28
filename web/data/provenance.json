@@ -2,22 +2,22 @@
   "cities": {
     "75056": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:10:48.295697+00:00",
+        "updated_at": "2026-12-28T13:07:38.899679+00:00",
         "latitude": 48.859,
         "longitude": 2.347,
         "avg_price_m2": 9655.17,
         "total_transactions": 9915,
-        "risks_count": null,
+        "risks_count": 2,
         "air_quality_score": null,
         "poi_sport": 321,
         "poi_park": 717,
         "poi_supermarket": 505,
         "poi_pharmacy": 869,
         "poi_school": 1263,
-        "poi_restaurant": 9160,
+        "poi_restaurant": 9158,
         "poi_hospital": 76
       },
-      "collected_at": "2026-12-27T11:10:48.295697+00:00",
+      "collected_at": "2026-12-28T13:07:38.899679+00:00",
       "geocoding": {
         "label": "Paris",
         "latitude": 48.859,
@@ -27,7 +27,15 @@
         "score": 0.9702754545454544,
         "insee_code": "75056"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "75056",
+        "commune": "PARIS",
+        "total_risks": 2,
+        "risks": [
+          "Inondation",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Paris",
         "measurements": {}
@@ -43,15 +51,15 @@
           "supermarket": 505,
           "pharmacy": 869,
           "school": 1263,
-          "restaurant": 9160,
+          "restaurant": 9158,
           "hospital": 76
         },
         "relation_id": 7444,
         "area_id": 3600007444,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/7444",
-        "collected_at": "2026-12-27T11:10:45.610221+00:00",
-        "source_timestamp": "2026-12-27T11:09:01Z",
+        "collected_at": "2026-12-28T13:07:34.938818+00:00",
+        "source_timestamp": "2026-12-28T13:04:51Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -80,12 +88,12 @@
     },
     "13055": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:11:08.57033+00:00",
+        "updated_at": "2026-12-28T13:08:00.982658+00:00",
         "latitude": 43.282,
         "longitude": 5.405,
         "avg_price_m2": 3367.14,
         "total_transactions": 3800,
-        "risks_count": null,
+        "risks_count": 15,
         "air_quality_score": null,
         "poi_sport": 49,
         "poi_park": 210,
@@ -95,7 +103,7 @@
         "poi_restaurant": 1177,
         "poi_hospital": 33
       },
-      "collected_at": "2026-12-27T11:11:08.570330+00:00",
+      "collected_at": "2026-12-28T13:08:00.982658+00:00",
       "geocoding": {
         "label": "Marseille",
         "latitude": 43.282,
@@ -105,7 +113,28 @@
         "score": 0.9663454545454545,
         "insee_code": "13055"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "13055",
+        "commune": "MARSEILLE",
+        "total_risks": 15,
+        "risks": [
+          "Affaissement minier",
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effondrements généralisés",
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par submersion marine",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Recul du trait de côte et de falaises",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Marseille",
         "measurements": {}
@@ -128,8 +157,8 @@
         "area_id": 3600076469,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/76469",
-        "collected_at": "2026-12-27T11:11:06.067689+00:00",
-        "source_timestamp": "2026-12-27T11:09:01Z",
+        "collected_at": "2026-12-28T13:07:58.252628+00:00",
+        "source_timestamp": "2026-12-28T13:05:50Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -158,12 +187,12 @@
     },
     "69123": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:11:29.175513+00:00",
+        "updated_at": "2026-12-28T13:08:13.590829+00:00",
         "latitude": 45.758,
         "longitude": 4.835,
         "avg_price_m2": 4689.66,
         "total_transactions": 1533,
-        "risks_count": null,
+        "risks_count": 17,
         "air_quality_score": null,
         "poi_sport": 93,
         "poi_park": 284,
@@ -173,7 +202,7 @@
         "poi_restaurant": 1607,
         "poi_hospital": 17
       },
-      "collected_at": "2026-12-27T11:11:29.175513+00:00",
+      "collected_at": "2026-12-28T13:08:13.590829+00:00",
       "geocoding": {
         "label": "Lyon",
         "latitude": 45.758,
@@ -183,7 +212,30 @@
         "score": 0.9639145454545454,
         "insee_code": "69123"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "69123",
+        "commune": "LYON",
+        "total_risks": 17,
+        "risks": [
+          "Effet de surpression",
+          "Effet thermique",
+          "Effet toxique",
+          "Foudre",
+          "Grêle",
+          "Inondation",
+          "Neige et pluies verglaçantes",
+          "Par remontées de nappes naturelles",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Séisme",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Lyon",
         "measurements": {}
@@ -208,7 +260,10 @@
         "source": "https://www.openstreetmap.org/relation/120965",
         "collected_at": "2026-12-27T11:11:26.555969+00:00",
         "source_timestamp": "2026-12-27T11:10:02Z",
-        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:08:10.220330+00:00"
       },
       "dvf": {
         "commune": "Lyon",
@@ -236,22 +291,22 @@
     },
     "31555": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:11:50.093666+00:00",
+        "updated_at": "2026-12-28T13:08:34.394845+00:00",
         "latitude": 43.604082,
         "longitude": 1.433805,
         "avg_price_m2": 3928.41,
         "total_transactions": 1730,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 71,
         "poi_park": 217,
         "poi_supermarket": 59,
         "poi_pharmacy": 154,
-        "poi_school": 383,
+        "poi_school": 382,
         "poi_restaurant": 876,
         "poi_hospital": 23
       },
-      "collected_at": "2026-12-27T11:11:50.093666+00:00",
+      "collected_at": "2026-12-28T13:08:34.394845+00:00",
       "geocoding": {
         "label": "Toulouse",
         "latitude": 43.604082,
@@ -261,7 +316,19 @@
         "score": 0.9638772727272726,
         "insee_code": "31555"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "31555",
+        "commune": "TOULOUSE",
+        "total_risks": 6,
+        "risks": [
+          "Effet thermique",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Risque industriel",
+          "Rupture de barrage"
+        ]
+      },
       "air": {
         "city": "Toulouse",
         "measurements": {}
@@ -276,7 +343,7 @@
           "park": 217,
           "supermarket": 59,
           "pharmacy": 154,
-          "school": 383,
+          "school": 382,
           "restaurant": 876,
           "hospital": 23
         },
@@ -284,8 +351,8 @@
         "area_id": 3600035738,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/35738",
-        "collected_at": "2026-12-27T11:11:47.757378+00:00",
-        "source_timestamp": "2026-12-27T11:10:02Z",
+        "collected_at": "2026-12-28T13:08:31.762211+00:00",
+        "source_timestamp": "2026-12-28T13:05:50Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -314,12 +381,12 @@
     },
     "06088": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:12:08.066691+00:00",
+        "updated_at": "2026-12-28T13:08:55.569519+00:00",
         "latitude": 43.71273,
         "longitude": 7.255313,
         "avg_price_m2": 5130.43,
         "total_transactions": 2519,
-        "risks_count": null,
+        "risks_count": 15,
         "air_quality_score": null,
         "poi_sport": 24,
         "poi_park": 120,
@@ -329,7 +396,7 @@
         "poi_restaurant": 790,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-27T11:12:08.066691+00:00",
+      "collected_at": "2026-12-28T13:08:55.569519+00:00",
       "geocoding": {
         "label": "Nice",
         "latitude": 43.71273,
@@ -339,7 +406,28 @@
         "score": 0.9622227272727273,
         "insee_code": "06088"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "06088",
+        "commune": "NICE",
+        "total_risks": 15,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effet thermique",
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par submersion marine",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Recul du trait de côte et de falaises",
+          "Risque industriel",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Nice",
         "measurements": {}
@@ -362,8 +450,8 @@
         "area_id": 3600170100,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/170100",
-        "collected_at": "2026-12-27T11:12:05.637501+00:00",
-        "source_timestamp": "2026-12-27T11:10:02Z",
+        "collected_at": "2026-12-28T13:08:52.820543+00:00",
+        "source_timestamp": "2026-12-28T13:06:49Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -392,22 +480,22 @@
     },
     "44109": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:12:36.188262+00:00",
+        "updated_at": "2026-12-28T13:09:30.363887+00:00",
         "latitude": 47.239367,
         "longitude": -1.555335,
         "avg_price_m2": 3812.17,
         "total_transactions": 1410,
-        "risks_count": null,
+        "risks_count": 22,
         "air_quality_score": null,
         "poi_sport": 45,
         "poi_park": 177,
         "poi_supermarket": 45,
         "poi_pharmacy": 78,
         "poi_school": 252,
-        "poi_restaurant": 571,
+        "poi_restaurant": 572,
         "poi_hospital": 11
       },
-      "collected_at": "2026-12-27T11:12:36.188262+00:00",
+      "collected_at": "2026-12-28T13:09:30.363887+00:00",
       "geocoding": {
         "label": "Nantes",
         "latitude": 47.239367,
@@ -417,7 +505,35 @@
         "score": 0.9618245454545453,
         "insee_code": "44109"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "44109",
+        "commune": "NANTES",
+        "total_risks": 22,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Affaissements et effondrements d'origine naturelle (cavités souterraines)",
+          "Avancée dunaire",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Engins de guerre",
+          "Foudre",
+          "Glissement de terrain",
+          "Grêle",
+          "Inondation",
+          "Mouvement de terrain",
+          "Neige et pluies verglaçantes",
+          "Par remontées de nappes naturelles",
+          "Par ruissellement et coulée de boue",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Nantes",
         "measurements": {}
@@ -433,15 +549,15 @@
           "supermarket": 45,
           "pharmacy": 78,
           "school": 252,
-          "restaurant": 571,
+          "restaurant": 572,
           "hospital": 11
         },
         "relation_id": 59874,
         "area_id": 3600059874,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/59874",
-        "collected_at": "2026-12-27T11:12:33.145225+00:00",
-        "source_timestamp": "2026-12-27T11:10:02Z",
+        "collected_at": "2026-12-28T13:09:27.673472+00:00",
+        "source_timestamp": "2026-12-28T13:06:49Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -470,12 +586,12 @@
     },
     "67482": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:12:51.683615+00:00",
+        "updated_at": "2026-12-28T13:09:44.363423+00:00",
         "latitude": 48.579831,
         "longitude": 7.761454,
         "avg_price_m2": null,
         "total_transactions": null,
-        "risks_count": null,
+        "risks_count": 15,
         "air_quality_score": null,
         "poi_sport": 27,
         "poi_park": 332,
@@ -485,7 +601,7 @@
         "poi_restaurant": 663,
         "poi_hospital": 15
       },
-      "collected_at": "2026-12-27T11:12:51.683615+00:00",
+      "collected_at": "2026-12-28T13:09:44.363423+00:00",
       "geocoding": {
         "label": "Strasbourg",
         "latitude": 48.579831,
@@ -495,7 +611,28 @@
         "score": 0.9613272727272727,
         "insee_code": "67482"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "67482",
+        "commune": "STRASBOURG",
+        "total_risks": 15,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effet de surpression",
+          "Effet thermique",
+          "Effet toxique",
+          "Engins de guerre",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par remontées de nappes naturelles",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Risque industriel",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Strasbourg",
         "measurements": {}
@@ -518,20 +655,20 @@
         "area_id": 3600071033,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/71033",
-        "collected_at": "2026-12-27T11:12:51.682565+00:00",
-        "source_timestamp": "2026-12-27T11:11:02Z",
+        "collected_at": "2026-12-28T13:09:44.362435+00:00",
+        "source_timestamp": "2026-12-28T13:07:50Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": null
     },
     "34172": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:13:13.539153+00:00",
+        "updated_at": "2026-12-28T13:10:02.88065+00:00",
         "latitude": 43.610476,
         "longitude": 3.87048,
         "avg_price_m2": 3620.69,
         "total_transactions": 1133,
-        "risks_count": null,
+        "risks_count": 12,
         "air_quality_score": null,
         "poi_sport": 40,
         "poi_park": 187,
@@ -541,7 +678,7 @@
         "poi_restaurant": 634,
         "poi_hospital": 20
       },
-      "collected_at": "2026-12-27T11:13:13.539153+00:00",
+      "collected_at": "2026-12-28T13:10:02.880650+00:00",
       "geocoding": {
         "label": "Montpellier",
         "latitude": 43.610476,
@@ -551,7 +688,25 @@
         "score": 0.9615745454545455,
         "insee_code": "34172"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "34172",
+        "commune": "MONTPELLIER",
+        "total_risks": 12,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Radon",
+          "Rupture de barrage",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Montpellier",
         "measurements": {}
@@ -574,8 +729,8 @@
         "area_id": 3600028722,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/28722",
-        "collected_at": "2026-12-27T11:13:11.245378+00:00",
-        "source_timestamp": "2026-12-27T11:11:02Z",
+        "collected_at": "2026-12-28T13:10:00.276418+00:00",
+        "source_timestamp": "2026-12-28T13:07:50Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -604,12 +759,12 @@
     },
     "33063": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:13:34.259364+00:00",
+        "updated_at": "2026-12-28T13:10:15.762694+00:00",
         "latitude": 44.851939,
         "longitude": -0.587877,
         "avg_price_m2": 4500,
         "total_transactions": 1922,
-        "risks_count": null,
+        "risks_count": 7,
         "air_quality_score": null,
         "poi_sport": 45,
         "poi_park": 112,
@@ -619,7 +774,7 @@
         "poi_restaurant": 840,
         "poi_hospital": 12
       },
-      "collected_at": "2026-12-27T11:13:34.259364+00:00",
+      "collected_at": "2026-12-28T13:10:15.762694+00:00",
       "geocoding": {
         "label": "Bordeaux",
         "latitude": 44.851939,
@@ -629,7 +784,20 @@
         "score": 0.96091,
         "insee_code": "33063"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "33063",
+        "commune": "BORDEAUX",
+        "total_risks": 7,
+        "risks": [
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Radon",
+          "Risque industriel",
+          "Séisme",
+          "Tassements différentiels"
+        ]
+      },
       "air": {
         "city": "Bordeaux",
         "measurements": {}
@@ -654,7 +822,10 @@
         "source": "https://www.openstreetmap.org/relation/105270",
         "collected_at": "2026-12-27T11:13:31.334924+00:00",
         "source_timestamp": "2026-12-27T11:12:02Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:10:12.333898+00:00"
       },
       "dvf": {
         "commune": "Bordeaux",
@@ -682,12 +853,12 @@
     },
     "59350": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:13:54.065203+00:00",
+        "updated_at": "2026-12-28T13:10:28.996831+00:00",
         "latitude": 50.630951,
         "longitude": 3.045391,
         "avg_price_m2": 3524.03,
         "total_transactions": 1434,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 24,
         "poi_park": 196,
@@ -697,7 +868,7 @@
         "poi_restaurant": 577,
         "poi_hospital": 22
       },
-      "collected_at": "2026-12-27T11:13:54.065203+00:00",
+      "collected_at": "2026-12-28T13:10:28.996831+00:00",
       "geocoding": {
         "label": "Lille",
         "latitude": 50.630951,
@@ -707,7 +878,19 @@
         "score": 0.9603745454545453,
         "insee_code": "59350"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "59350",
+        "commune": "LILLE",
+        "total_risks": 6,
+        "risks": [
+          "Engins de guerre",
+          "Inondation",
+          "Mouvement de terrain",
+          "Risque industriel",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Lille",
         "measurements": {}
@@ -732,7 +915,10 @@
         "source": "https://www.openstreetmap.org/relation/58404",
         "collected_at": "2026-12-27T11:13:51.129211+00:00",
         "source_timestamp": "2026-12-27T11:12:02Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:10:25.677353+00:00"
       },
       "dvf": {
         "commune": "Lille",
@@ -760,12 +946,12 @@
     },
     "83137": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:14:21.686899+00:00",
+        "updated_at": "2026-12-28T13:10:39.325834+00:00",
         "latitude": 43.136696,
         "longitude": 5.933796,
         "avg_price_m2": 2950,
         "total_transactions": 882,
-        "risks_count": null,
+        "risks_count": 15,
         "air_quality_score": null,
         "poi_sport": 14,
         "poi_park": 75,
@@ -775,7 +961,7 @@
         "poi_restaurant": 208,
         "poi_hospital": 7
       },
-      "collected_at": "2026-12-27T11:14:21.686899+00:00",
+      "collected_at": "2026-12-28T13:10:39.325834+00:00",
       "geocoding": {
         "label": "Toulon",
         "latitude": 43.136696,
@@ -785,7 +971,28 @@
         "score": 0.9590781818181817,
         "insee_code": "83137"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "83137",
+        "commune": "TOULON",
+        "total_risks": 15,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Nucléaire",
+          "Par submersion marine",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Radon",
+          "Recul du trait de côte et de falaises",
+          "Risque industriel",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Toulon",
         "measurements": {}
@@ -810,7 +1017,10 @@
         "source": "https://www.openstreetmap.org/relation/35280",
         "collected_at": "2026-12-27T11:14:19.123054+00:00",
         "source_timestamp": "2026-12-27T11:12:02Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:10:36.746411+00:00"
       },
       "dvf": {
         "commune": "Toulon",
@@ -838,12 +1048,12 @@
     },
     "29019": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:14:34.606621+00:00",
+        "updated_at": "2026-12-28T13:10:50.441067+00:00",
         "latitude": 48.406145,
         "longitude": -4.497735,
         "avg_price_m2": 2470,
         "total_transactions": 619,
-        "risks_count": null,
+        "risks_count": 11,
         "air_quality_score": null,
         "poi_sport": 20,
         "poi_park": 134,
@@ -853,7 +1063,7 @@
         "poi_restaurant": 207,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-27T11:14:34.606621+00:00",
+      "collected_at": "2026-12-28T13:10:50.441067+00:00",
       "geocoding": {
         "label": "Brest",
         "latitude": 48.406145,
@@ -863,7 +1073,24 @@
         "score": 0.9580336363636363,
         "insee_code": "29019"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "29019",
+        "commune": "BREST",
+        "total_risks": 11,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effet de surpression",
+          "Effet thermique",
+          "Effet toxique",
+          "Inondation",
+          "Mouvement de terrain",
+          "Nucléaire",
+          "Par submersion marine",
+          "Radon",
+          "Risque industriel",
+          "Séisme"
+        ]
+      },
       "air": {
         "city": "Brest",
         "measurements": {}
@@ -888,7 +1115,10 @@
         "source": "https://www.openstreetmap.org/relation/1076124",
         "collected_at": "2026-12-27T11:14:32.603923+00:00",
         "source_timestamp": "2026-12-27T11:12:02Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:10:48.071232+00:00"
       },
       "dvf": {
         "commune": "Brest",
@@ -916,12 +1146,12 @@
     },
     "35238": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:14:50.16328+00:00",
+        "updated_at": "2026-12-28T13:11:09.025059+00:00",
         "latitude": 48.110899,
         "longitude": -1.68365,
         "avg_price_m2": 4411.76,
         "total_transactions": 667,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 37,
         "poi_park": 157,
@@ -931,7 +1161,7 @@
         "poi_restaurant": 369,
         "poi_hospital": 15
       },
-      "collected_at": "2026-12-27T11:14:50.163280+00:00",
+      "collected_at": "2026-12-28T13:11:09.025059+00:00",
       "geocoding": {
         "label": "Rennes",
         "latitude": 48.110899,
@@ -941,7 +1171,19 @@
         "score": 0.960231818181818,
         "insee_code": "35238"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "35238",
+        "commune": "RENNES",
+        "total_risks": 6,
+        "risks": [
+          "Inondation",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Séisme",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Rennes",
         "measurements": {}
@@ -964,8 +1206,8 @@
         "area_id": 3600054517,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/54517",
-        "collected_at": "2026-12-27T11:14:48.004958+00:00",
-        "source_timestamp": "2026-12-27T11:13:02Z",
+        "collected_at": "2026-12-28T13:11:06.490801+00:00",
+        "source_timestamp": "2026-12-28T13:08:49Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -994,12 +1236,12 @@
     },
     "14118": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:15:02.921221+00:00",
+        "updated_at": "2026-12-28T13:11:24.438733+00:00",
         "latitude": 49.184316,
         "longitude": -0.37193,
         "avg_price_m2": 3529.41,
         "total_transactions": 425,
-        "risks_count": null,
+        "risks_count": 7,
         "air_quality_score": null,
         "poi_sport": 17,
         "poi_park": 72,
@@ -1009,7 +1251,7 @@
         "poi_restaurant": 249,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-27T11:15:02.921221+00:00",
+      "collected_at": "2026-12-28T13:11:24.438733+00:00",
       "geocoding": {
         "label": "Caen",
         "latitude": 49.184316,
@@ -1019,7 +1261,20 @@
         "score": 0.9568372727272727,
         "insee_code": "14118"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "14118",
+        "commune": "CAEN",
+        "total_risks": 7,
+        "risks": [
+          "Inondation",
+          "Par remontées de nappes naturelles",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Séisme",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Caen",
         "measurements": {}
@@ -1042,9 +1297,9 @@
         "area_id": 3600149197,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/149197",
-        "collected_at": "2026-12-27T11:15:01.073359+00:00",
-        "source_timestamp": "2026-12-27T11:13:02Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "collected_at": "2026-12-28T13:11:22.297684+00:00",
+        "source_timestamp": "2026-12-28T13:09:52Z",
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
         "commune": "Caen",
@@ -1072,12 +1327,12 @@
     },
     "76540": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:15:18.015723+00:00",
+        "updated_at": "2026-12-28T13:11:39.992477+00:00",
         "latitude": 49.440051,
         "longitude": 1.093912,
         "avg_price_m2": 2893.75,
         "total_transactions": 869,
-        "risks_count": null,
+        "risks_count": 16,
         "air_quality_score": null,
         "poi_sport": 22,
         "poi_park": 55,
@@ -1087,7 +1342,7 @@
         "poi_restaurant": 289,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-27T11:15:18.015723+00:00",
+      "collected_at": "2026-12-28T13:11:39.992477+00:00",
       "geocoding": {
         "label": "Rouen",
         "latitude": 49.440051,
@@ -1097,7 +1352,29 @@
         "score": 0.9571681818181818,
         "insee_code": "76540"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "76540",
+        "commune": "ROUEN",
+        "total_risks": 16,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Affaissements et effondrements d'origine naturelle (cavités souterraines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effet de surpression",
+          "Effet thermique",
+          "Effet toxique",
+          "Engins de guerre",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par remontées de nappes naturelles",
+          "Par ruissellement et coulée de boue",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Par une crue à débordement lent de cours d'eau",
+          "Risque industriel",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Rouen",
         "measurements": {}
@@ -1120,9 +1397,9 @@
         "area_id": 3600075628,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/75628",
-        "collected_at": "2026-12-27T11:15:16.014263+00:00",
-        "source_timestamp": "2026-12-27T11:14:03Z",
-        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
+        "collected_at": "2026-12-28T13:11:37.678690+00:00",
+        "source_timestamp": "2026-12-28T13:08:49Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Rouen",
@@ -1150,12 +1427,12 @@
     },
     "49007": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:15:38.085446+00:00",
+        "updated_at": "2026-12-28T13:11:49.213965+00:00",
         "latitude": 47.467471,
         "longitude": -0.561615,
         "avg_price_m2": 3529.41,
         "total_transactions": 591,
-        "risks_count": null,
+        "risks_count": 16,
         "air_quality_score": null,
         "poi_sport": 20,
         "poi_park": 120,
@@ -1165,7 +1442,7 @@
         "poi_restaurant": 265,
         "poi_hospital": 6
       },
-      "collected_at": "2026-12-27T11:15:38.085446+00:00",
+      "collected_at": "2026-12-28T13:11:49.213965+00:00",
       "geocoding": {
         "label": "Angers",
         "latitude": 47.467471,
@@ -1175,7 +1452,29 @@
         "score": 0.9585372727272727,
         "insee_code": "49007"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "49007",
+        "commune": "ANGERS",
+        "total_risks": 16,
+        "risks": [
+          "Affaissement minier",
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Affaissements et effondrements d'origine naturelle (cavités souterraines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effondrements généralisés",
+          "Foudre",
+          "Grêle",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Angers",
         "measurements": {}
@@ -1200,7 +1499,10 @@
         "source": "https://www.openstreetmap.org/relation/178351",
         "collected_at": "2026-12-27T11:15:36.032917+00:00",
         "source_timestamp": "2026-12-27T11:14:03Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:11:47.069718+00:00"
       },
       "dvf": {
         "commune": "Angers",
@@ -1228,12 +1530,12 @@
     },
     "37261": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:16:00.095067+00:00",
+        "updated_at": "2026-12-28T13:12:07.449953+00:00",
         "latitude": 47.395476,
         "longitude": 0.695848,
         "avg_price_m2": 3107.14,
         "total_transactions": 675,
-        "risks_count": null,
+        "risks_count": 3,
         "air_quality_score": null,
         "poi_sport": 25,
         "poi_park": 142,
@@ -1243,7 +1545,7 @@
         "poi_restaurant": 258,
         "poi_hospital": 3
       },
-      "collected_at": "2026-12-27T11:16:00.095067+00:00",
+      "collected_at": "2026-12-28T13:12:07.449953+00:00",
       "geocoding": {
         "label": "Tours",
         "latitude": 47.395476,
@@ -1253,7 +1555,16 @@
         "score": 0.9579345454545454,
         "insee_code": "37261"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "37261",
+        "commune": "TOURS",
+        "total_risks": 3,
+        "risks": [
+          "Inondation",
+          "Mouvement de terrain",
+          "Séisme"
+        ]
+      },
       "air": {
         "city": "Tours",
         "measurements": {}
@@ -1276,8 +1587,8 @@
         "area_id": 3600076306,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/76306",
-        "collected_at": "2026-12-27T11:15:58.406942+00:00",
-        "source_timestamp": "2026-12-27T11:14:03Z",
+        "collected_at": "2026-12-28T13:12:05.447332+00:00",
+        "source_timestamp": "2026-12-28T13:09:52Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -1306,12 +1617,12 @@
     },
     "21231": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:16:15.594806+00:00",
+        "updated_at": "2026-12-28T13:12:22.167793+00:00",
         "latitude": 47.331953,
         "longitude": 5.033601,
         "avg_price_m2": 3076.92,
         "total_transactions": 615,
-        "risks_count": null,
+        "risks_count": 12,
         "air_quality_score": null,
         "poi_sport": 22,
         "poi_park": 172,
@@ -1321,7 +1632,7 @@
         "poi_restaurant": 313,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-27T11:16:15.594806+00:00",
+      "collected_at": "2026-12-28T13:12:22.167793+00:00",
       "geocoding": {
         "label": "Dijon",
         "latitude": 47.331953,
@@ -1331,7 +1642,25 @@
         "score": 0.9586172727272726,
         "insee_code": "21231"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "21231",
+        "commune": "DIJON",
+        "total_risks": 12,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effet de surpression",
+          "Effet thermique",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par une crue à débordement lent de cours d'eau",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Dijon",
         "measurements": {}
@@ -1354,8 +1683,8 @@
         "area_id": 3600074090,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/74090",
-        "collected_at": "2026-12-27T11:16:12.585668+00:00",
-        "source_timestamp": "2026-12-27T11:15:04Z",
+        "collected_at": "2026-12-28T13:12:20.197214+00:00",
+        "source_timestamp": "2026-12-28T13:10:52Z",
         "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
@@ -1384,12 +1713,12 @@
     },
     "63113": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:16:31.867198+00:00",
+        "updated_at": "2026-12-28T13:12:36.708014+00:00",
         "latitude": 45.786671,
         "longitude": 3.107055,
         "avg_price_m2": 2432.58,
         "total_transactions": 368,
-        "risks_count": null,
+        "risks_count": 16,
         "air_quality_score": null,
         "poi_sport": 17,
         "poi_park": 74,
@@ -1399,7 +1728,7 @@
         "poi_restaurant": 295,
         "poi_hospital": 6
       },
-      "collected_at": "2026-12-27T11:16:31.867198+00:00",
+      "collected_at": "2026-12-28T13:12:36.708014+00:00",
       "geocoding": {
         "label": "Clermont-Ferrand",
         "latitude": 45.786671,
@@ -1409,7 +1738,29 @@
         "score": 0.9581599999999999,
         "insee_code": "63113"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "63113",
+        "commune": "CLERMONT-FERRAND",
+        "total_risks": 16,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effet de surpression",
+          "Effet thermique",
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Risque industriel",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Clermont-Ferrand",
         "measurements": {}
@@ -1432,8 +1783,8 @@
         "area_id": 3600110866,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/110866",
-        "collected_at": "2026-12-27T11:16:30.042116+00:00",
-        "source_timestamp": "2026-12-27T11:14:03Z",
+        "collected_at": "2026-12-28T13:12:34.352886+00:00",
+        "source_timestamp": "2026-12-28T13:09:52Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -1462,12 +1813,12 @@
     },
     "38185": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:16:51.047852+00:00",
+        "updated_at": "2026-12-28T13:12:56.20723+00:00",
         "latitude": 45.182828,
         "longitude": 5.724301,
         "avg_price_m2": 2800,
         "total_transactions": 385,
-        "risks_count": null,
+        "risks_count": 12,
         "air_quality_score": null,
         "poi_sport": 32,
         "poi_park": 144,
@@ -1477,7 +1828,7 @@
         "poi_restaurant": 426,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-27T11:16:51.047852+00:00",
+      "collected_at": "2026-12-28T13:12:56.207230+00:00",
       "geocoding": {
         "label": "Grenoble",
         "latitude": 45.182828,
@@ -1487,7 +1838,25 @@
         "score": 0.9584545454545453,
         "insee_code": "38185"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "38185",
+        "commune": "GRENOBLE",
+        "total_risks": 12,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effet thermique",
+          "Feu de forêt",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Par une crue à débordement lent de cours d'eau",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Grenoble",
         "measurements": {}
@@ -1510,8 +1879,8 @@
         "area_id": 3600080348,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/80348",
-        "collected_at": "2026-12-27T11:16:48.169965+00:00",
-        "source_timestamp": "2026-12-27T11:15:04Z",
+        "collected_at": "2026-12-28T13:12:53.765702+00:00",
+        "source_timestamp": "2026-12-28T13:10:52Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -1540,12 +1909,12 @@
     },
     "06029": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:17:14.99611+00:00",
+        "updated_at": "2026-12-28T13:13:03.570148+00:00",
         "latitude": 43.555468,
         "longitude": 7.004585,
         "avg_price_m2": 5756.8,
         "total_transactions": 620,
-        "risks_count": null,
+        "risks_count": 13,
         "air_quality_score": null,
         "poi_sport": 10,
         "poi_park": 46,
@@ -1555,7 +1924,7 @@
         "poi_restaurant": 252,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-27T11:17:14.996110+00:00",
+      "collected_at": "2026-12-28T13:13:03.570148+00:00",
       "geocoding": {
         "label": "Cannes",
         "latitude": 43.555468,
@@ -1565,7 +1934,26 @@
         "score": 0.955081818181818,
         "insee_code": "06029"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "06029",
+        "commune": "CANNES",
+        "total_risks": 13,
+        "risks": [
+          "Feu de forêt",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par ruissellement et coulée de boue",
+          "Par submersion marine",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Radon",
+          "Recul du trait de côte et de falaises",
+          "Rupture de barrage",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Cannes",
         "measurements": {}
@@ -1590,7 +1978,10 @@
         "source": "https://www.openstreetmap.org/relation/91734",
         "collected_at": "2026-12-27T11:17:14.894808+00:00",
         "source_timestamp": "2026-12-27T11:15:04Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:13:03.488774+00:00"
       },
       "dvf": {
         "commune": "Cannes",
@@ -1618,12 +2009,12 @@
     },
     "87085": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:17:32.743094+00:00",
+        "updated_at": "2026-12-28T13:13:12.619213+00:00",
         "latitude": 45.856159,
         "longitude": 1.221254,
         "avg_price_m2": 1721.96,
         "total_transactions": 512,
-        "risks_count": null,
+        "risks_count": 13,
         "air_quality_score": null,
         "poi_sport": 13,
         "poi_park": 100,
@@ -1633,7 +2024,7 @@
         "poi_restaurant": 245,
         "poi_hospital": 14
       },
-      "collected_at": "2026-12-27T11:17:32.743094+00:00",
+      "collected_at": "2026-12-28T13:13:12.619213+00:00",
       "geocoding": {
         "label": "Limoges",
         "latitude": 45.856159,
@@ -1643,7 +2034,26 @@
         "score": 0.9576190909090907,
         "insee_code": "87085"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "87085",
+        "commune": "LIMOGES",
+        "total_risks": 13,
+        "risks": [
+          "Affaissement minier",
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effondrements localisés",
+          "Foudre",
+          "Inondation",
+          "Mouvement de terrain",
+          "Neige et pluies verglaçantes",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Rupture de barrage",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Limoges",
         "measurements": {}
@@ -1668,7 +2078,10 @@
         "source": "https://www.openstreetmap.org/relation/114172",
         "collected_at": "2026-12-27T11:17:30.697823+00:00",
         "source_timestamp": "2026-12-27T11:16:05Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:13:10.500834+00:00"
       },
       "dvf": {
         "commune": "Limoges",
@@ -1696,12 +2109,12 @@
     },
     "86194": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:17:48.942241+00:00",
+        "updated_at": "2026-12-28T13:13:21.819345+00:00",
         "latitude": 46.586578,
         "longitude": 0.35668,
         "avg_price_m2": 2125,
         "total_transactions": 375,
-        "risks_count": null,
+        "risks_count": 8,
         "air_quality_score": null,
         "poi_sport": 11,
         "poi_park": 43,
@@ -1711,7 +2124,7 @@
         "poi_restaurant": 134,
         "poi_hospital": 5
       },
-      "collected_at": "2026-12-27T11:17:48.942241+00:00",
+      "collected_at": "2026-12-28T13:13:21.819345+00:00",
       "geocoding": {
         "label": "Poitiers",
         "latitude": 46.586578,
@@ -1721,7 +2134,21 @@
         "score": 0.9559454545454544,
         "insee_code": "86194"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "86194",
+        "commune": "POITIERS",
+        "total_risks": 8,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Inondation",
+          "Mouvement de terrain",
+          "Phénomène lié à l'atmosphère",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Poitiers",
         "measurements": {}
@@ -1746,7 +2173,10 @@
         "source": "https://www.openstreetmap.org/relation/132348",
         "collected_at": "2026-12-27T11:17:47.304951+00:00",
         "source_timestamp": "2026-12-27T11:16:05Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:13:19.789560+00:00"
       },
       "dvf": {
         "commune": "Poitiers",
@@ -1774,12 +2204,12 @@
     },
     "72181": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:18:04.053883+00:00",
+        "updated_at": "2026-12-28T13:13:30.638673+00:00",
         "latitude": 47.993335,
         "longitude": 0.191169,
         "avg_price_m2": 2217.82,
         "total_transactions": 685,
-        "risks_count": null,
+        "risks_count": 10,
         "air_quality_score": null,
         "poi_sport": 25,
         "poi_park": 105,
@@ -1789,7 +2219,7 @@
         "poi_restaurant": 169,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-27T11:18:04.053883+00:00",
+      "collected_at": "2026-12-28T13:13:30.638673+00:00",
       "geocoding": {
         "label": "Le Mans",
         "latitude": 47.993335,
@@ -1799,7 +2229,23 @@
         "score": 0.9581563636363635,
         "insee_code": "72181"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "72181",
+        "commune": "LE MANS",
+        "total_risks": 10,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Effet de projection",
+          "Effet de surpression",
+          "Effet thermique",
+          "Feu de forêt",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Risque industriel"
+        ]
+      },
       "air": {
         "city": "Le Mans",
         "measurements": {}
@@ -1824,7 +2270,10 @@
         "source": "https://www.openstreetmap.org/relation/107435",
         "collected_at": "2026-12-27T11:18:02.244615+00:00",
         "source_timestamp": "2026-12-27T11:16:05Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:13:28.637503+00:00"
       },
       "dvf": {
         "commune": "Le Mans",
@@ -1852,12 +2301,12 @@
     },
     "42218": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:18:18.26273+00:00",
+        "updated_at": "2026-12-28T13:13:45.175592+00:00",
         "latitude": 45.430195,
         "longitude": 4.370045,
         "avg_price_m2": 1414.28,
         "total_transactions": 526,
-        "risks_count": null,
+        "risks_count": 19,
         "air_quality_score": null,
         "poi_sport": 17,
         "poi_park": 109,
@@ -1867,7 +2316,7 @@
         "poi_restaurant": 192,
         "poi_hospital": 4
       },
-      "collected_at": "2026-12-27T11:18:18.262730+00:00",
+      "collected_at": "2026-12-28T13:13:45.175592+00:00",
       "geocoding": {
         "label": "Saint-Étienne",
         "latitude": 45.430195,
@@ -1877,7 +2326,32 @@
         "score": 0.9589236363636363,
         "insee_code": "42218"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "42218",
+        "commune": "SAINT-ETIENNE",
+        "total_risks": 19,
+        "risks": [
+          "Affaissement minier",
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effondrements localisés",
+          "Engins de guerre",
+          "Glissement de terrain",
+          "Glissements ou mouvements de pente",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Par une crue à débordement lent de cours d'eau",
+          "Phénomène lié à l'atmosphère",
+          "Radon",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Séisme",
+          "Tassements",
+          "Tassements différentiels",
+          "Tempête et grains (vent)"
+        ]
+      },
       "air": {
         "city": "Saint-Étienne",
         "measurements": {}
@@ -1900,9 +2374,9 @@
         "area_id": 3600117905,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/117905",
-        "collected_at": "2026-12-27T11:18:16.177220+00:00",
-        "source_timestamp": "2026-12-27T11:17:06Z",
-        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
+        "collected_at": "2026-12-28T13:13:42.951018+00:00",
+        "source_timestamp": "2026-12-28T13:10:52Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Saint-Étienne",
@@ -1930,22 +2404,22 @@
     },
     "51454": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:18:27.412635+00:00",
+        "updated_at": "2026-12-28T13:14:01.397736+00:00",
         "latitude": 49.250948,
         "longitude": 4.055595,
         "avg_price_m2": 2787.74,
         "total_transactions": 680,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 17,
         "poi_park": 164,
-        "poi_supermarket": 36,
+        "poi_supermarket": 35,
         "poi_pharmacy": 69,
         "poi_school": 202,
         "poi_restaurant": 241,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-27T11:18:27.412635+00:00",
+      "collected_at": "2026-12-28T13:14:01.397736+00:00",
       "geocoding": {
         "label": "Reims",
         "latitude": 49.250948,
@@ -1955,7 +2429,19 @@
         "score": 0.959041818181818,
         "insee_code": "51454"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "51454",
+        "commune": "REIMS",
+        "total_risks": 6,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Reims",
         "measurements": {}
@@ -1968,7 +2454,7 @@
         "counts": {
           "sport": 17,
           "park": 164,
-          "supermarket": 36,
+          "supermarket": 35,
           "pharmacy": 69,
           "school": 202,
           "restaurant": 241,
@@ -1978,12 +2464,9 @@
         "area_id": 3600036458,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/36458",
-        "collected_at": "2026-12-26T11:06:09.172365+00:00",
-        "source_timestamp": "2026-12-26T11:04:20Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-27T11:18:25.738196+00:00"
+        "collected_at": "2026-12-28T13:13:59.505708+00:00",
+        "source_timestamp": "2026-12-28T13:11:52Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Reims",
@@ -2011,12 +2494,12 @@
     },
     "54395": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:18:43.815067+00:00",
+        "updated_at": "2026-12-28T13:14:15.106774+00:00",
         "latitude": 48.688135,
         "longitude": 6.171263,
         "avg_price_m2": 2400,
         "total_transactions": 451,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 17,
         "poi_park": 69,
@@ -2026,7 +2509,7 @@
         "poi_restaurant": 255,
         "poi_hospital": 12
       },
-      "collected_at": "2026-12-27T11:18:43.815067+00:00",
+      "collected_at": "2026-12-28T13:14:15.106774+00:00",
       "geocoding": {
         "label": "Nancy",
         "latitude": 48.688135,
@@ -2036,7 +2519,19 @@
         "score": 0.9565927272727272,
         "insee_code": "54395"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "54395",
+        "commune": "NANCY",
+        "total_risks": 6,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Rupture de barrage",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Nancy",
         "measurements": {}
@@ -2059,9 +2554,9 @@
         "area_id": 3600052399,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/52399",
-        "collected_at": "2026-12-27T11:18:42.000716+00:00",
-        "source_timestamp": "2026-12-27T11:17:06Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "collected_at": "2026-12-28T13:14:13.038694+00:00",
+        "source_timestamp": "2026-12-28T13:12:53Z",
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
         "commune": "Nancy",
@@ -2089,12 +2584,12 @@
     },
     "17300": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:18:58.780783+00:00",
+        "updated_at": "2026-12-28T13:14:34.507368+00:00",
         "latitude": 46.157457,
         "longitude": -1.170642,
         "avg_price_m2": 4683.33,
         "total_transactions": 549,
-        "risks_count": null,
+        "risks_count": 8,
         "air_quality_score": null,
         "poi_sport": 9,
         "poi_park": 74,
@@ -2104,7 +2599,7 @@
         "poi_restaurant": 260,
         "poi_hospital": 5
       },
-      "collected_at": "2026-12-27T11:18:58.780783+00:00",
+      "collected_at": "2026-12-28T13:14:34.507368+00:00",
       "geocoding": {
         "label": "La Rochelle",
         "latitude": 46.157457,
@@ -2114,7 +2609,21 @@
         "score": 0.9554063636363637,
         "insee_code": "17300"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "17300",
+        "commune": "LA ROCHELLE",
+        "total_risks": 8,
+        "risks": [
+          "Inondation",
+          "Mouvement de terrain",
+          "Par submersion marine",
+          "Phénomène lié à l'atmosphère",
+          "Séisme",
+          "Tassements différentiels",
+          "Tempête et grains (vent)",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "La Rochelle",
         "measurements": {}
@@ -2137,8 +2646,8 @@
         "area_id": 3600117858,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/117858",
-        "collected_at": "2026-12-27T11:18:56.623514+00:00",
-        "source_timestamp": "2026-12-27T11:17:06Z",
+        "collected_at": "2026-12-28T13:14:30.839068+00:00",
+        "source_timestamp": "2026-12-28T13:12:53Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2167,12 +2676,12 @@
     },
     "25056": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:19:06.972862+00:00",
+        "updated_at": "2026-12-28T13:14:49.261889+00:00",
         "latitude": 47.251938,
         "longitude": 6.001699,
         "avg_price_m2": 2393.94,
         "total_transactions": 263,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
         "poi_sport": 16,
         "poi_park": 92,
@@ -2182,7 +2691,7 @@
         "poi_restaurant": 176,
         "poi_hospital": 10
       },
-      "collected_at": "2026-12-27T11:19:06.972862+00:00",
+      "collected_at": "2026-12-28T13:14:49.261889+00:00",
       "geocoding": {
         "label": "Besançon",
         "latitude": 47.251938,
@@ -2192,7 +2701,19 @@
         "score": 0.9571999999999999,
         "insee_code": "25056"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "25056",
+        "commune": "BESANCON",
+        "total_risks": 6,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Eboulement ou chutes de pierres et de blocs",
+          "Inondation",
+          "Mouvement de terrain",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Besançon",
         "measurements": {}
@@ -2215,12 +2736,9 @@
         "area_id": 3600103599,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/103599",
-        "collected_at": "2026-12-26T11:06:39.501817+00:00",
-        "source_timestamp": "2026-12-26T11:05:20Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-27T11:19:05.334442+00:00"
+        "collected_at": "2026-12-28T13:14:47.288141+00:00",
+        "source_timestamp": "2026-12-28T13:12:53Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Besançon",
@@ -2248,22 +2766,22 @@
     },
     "45234": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:19:16.629695+00:00",
+        "updated_at": "2026-12-28T13:15:07.544286+00:00",
         "latitude": 47.87384,
         "longitude": 1.911236,
         "avg_price_m2": 2694.44,
         "total_transactions": 413,
-        "risks_count": null,
+        "risks_count": 6,
         "air_quality_score": null,
-        "poi_sport": 10,
-        "poi_park": 103,
+        "poi_sport": 11,
+        "poi_park": 104,
         "poi_supermarket": 19,
         "poi_pharmacy": 24,
         "poi_school": 119,
-        "poi_restaurant": 155,
+        "poi_restaurant": 153,
         "poi_hospital": 2
       },
-      "collected_at": "2026-12-27T11:19:16.629695+00:00",
+      "collected_at": "2026-12-28T13:15:07.544286+00:00",
       "geocoding": {
         "label": "Orléans",
         "latitude": 47.87384,
@@ -2273,7 +2791,19 @@
         "score": 0.9571172727272726,
         "insee_code": "45234"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "45234",
+        "commune": "ORLEANS",
+        "total_risks": 6,
+        "risks": [
+          "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Orléans",
         "measurements": {}
@@ -2284,24 +2814,21 @@
         "insee_code": "45234",
         "scope_label": "Orléans",
         "counts": {
-          "sport": 10,
-          "park": 103,
+          "sport": 11,
+          "park": 104,
           "supermarket": 19,
           "pharmacy": 24,
           "school": 119,
-          "restaurant": 155,
+          "restaurant": 153,
           "hospital": 2
         },
         "relation_id": 147559,
         "area_id": 3600147559,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/147559",
-        "collected_at": "2026-12-26T11:06:54.981542+00:00",
-        "source_timestamp": "2026-12-26T11:05:20Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-        "retained": true,
-        "refresh_status": "failed",
-        "last_attempt_at": "2026-12-27T11:19:14.823534+00:00"
+        "collected_at": "2026-12-28T13:15:04.913776+00:00",
+        "source_timestamp": "2026-12-28T13:12:53Z",
+        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
         "commune": "Orléans",
@@ -2329,12 +2856,12 @@
     },
     "66136": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:19:30.882991+00:00",
+        "updated_at": "2026-12-28T13:15:19.855814+00:00",
         "latitude": 42.701507,
         "longitude": 2.902811,
         "avg_price_m2": 1900.5,
         "total_transactions": 680,
-        "risks_count": null,
+        "risks_count": 8,
         "air_quality_score": null,
         "poi_sport": 15,
         "poi_park": 86,
@@ -2344,7 +2871,7 @@
         "poi_restaurant": 206,
         "poi_hospital": 10
       },
-      "collected_at": "2026-12-27T11:19:30.882991+00:00",
+      "collected_at": "2026-12-28T13:15:19.855814+00:00",
       "geocoding": {
         "label": "Perpignan",
         "latitude": 42.701507,
@@ -2354,7 +2881,21 @@
         "score": 0.9573181818181817,
         "insee_code": "66136"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "66136",
+        "commune": "PERPIGNAN",
+        "total_risks": 8,
+        "risks": [
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Radon",
+          "Rupture de barrage",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Perpignan",
         "measurements": {}
@@ -2377,8 +2918,8 @@
         "area_id": 3600018000,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/18000",
-        "collected_at": "2026-12-27T11:19:29.161531+00:00",
-        "source_timestamp": "2026-12-27T11:18:06Z",
+        "collected_at": "2026-12-28T13:15:17.856802+00:00",
+        "source_timestamp": "2026-12-28T13:13:54Z",
         "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
@@ -2407,12 +2948,12 @@
     },
     "84007": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:19:44.588344+00:00",
+        "updated_at": "2026-12-28T13:15:29.917724+00:00",
         "latitude": 43.936345,
         "longitude": 4.848861,
         "avg_price_m2": 2532.47,
         "total_transactions": 611,
-        "risks_count": null,
+        "risks_count": 11,
         "air_quality_score": null,
         "poi_sport": 8,
         "poi_park": 50,
@@ -2422,7 +2963,7 @@
         "poi_restaurant": 283,
         "poi_hospital": 8
       },
-      "collected_at": "2026-12-27T11:19:44.588344+00:00",
+      "collected_at": "2026-12-28T13:15:29.917724+00:00",
       "geocoding": {
         "label": "Avignon",
         "latitude": 43.936345,
@@ -2432,7 +2973,24 @@
         "score": 0.9560590909090909,
         "insee_code": "84007"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "84007",
+        "commune": "AVIGNON",
+        "total_risks": 11,
+        "risks": [
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effet de surpression",
+          "Feu de forêt",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par une crue à débordement lent de cours d'eau",
+          "Risque industriel",
+          "Rupture de barrage",
+          "Séisme",
+          "Tassements différentiels",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Avignon",
         "measurements": {}
@@ -2457,7 +3015,10 @@
         "source": "https://www.openstreetmap.org/relation/102478",
         "collected_at": "2026-12-27T11:19:42.778602+00:00",
         "source_timestamp": "2026-12-27T11:18:06Z",
-        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter",
+        "retained": true,
+        "refresh_status": "failed",
+        "last_attempt_at": "2026-12-28T13:15:27.624173+00:00"
       },
       "dvf": {
         "commune": "Avignon",
@@ -2485,12 +3046,12 @@
     },
     "64445": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:20:00.872582+00:00",
+        "updated_at": "2026-12-28T13:15:49.632716+00:00",
         "latitude": 43.316034,
         "longitude": -0.343106,
         "avg_price_m2": 2310.89,
         "total_transactions": 394,
-        "risks_count": null,
+        "risks_count": 5,
         "air_quality_score": null,
         "poi_sport": 18,
         "poi_park": 89,
@@ -2500,7 +3061,7 @@
         "poi_restaurant": 156,
         "poi_hospital": 9
       },
-      "collected_at": "2026-12-27T11:20:00.872582+00:00",
+      "collected_at": "2026-12-28T13:15:49.632716+00:00",
       "geocoding": {
         "label": "Pau",
         "latitude": 43.316034,
@@ -2510,7 +3071,18 @@
         "score": 0.9554399999999998,
         "insee_code": "64445"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "64445",
+        "commune": "PAU",
+        "total_risks": 5,
+        "risks": [
+          "Inondation",
+          "Par ruissellement et coulée de boue",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Pau",
         "measurements": {}
@@ -2533,8 +3105,8 @@
         "area_id": 3600162431,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/162431",
-        "collected_at": "2026-12-27T11:19:59.120598+00:00",
-        "source_timestamp": "2026-12-27T11:18:06Z",
+        "collected_at": "2026-12-28T13:15:47.608117+00:00",
+        "source_timestamp": "2026-12-28T13:13:54Z",
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
       },
       "dvf": {
@@ -2563,12 +3135,12 @@
     },
     "64102": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:20:08.240013+00:00",
+        "updated_at": "2026-12-28T13:15:56.269962+00:00",
         "latitude": 43.488544,
         "longitude": -1.466564,
         "avg_price_m2": 3789.6,
         "total_transactions": 206,
-        "risks_count": null,
+        "risks_count": 5,
         "air_quality_score": null,
         "poi_sport": 13,
         "poi_park": 44,
@@ -2578,7 +3150,7 @@
         "poi_restaurant": 131,
         "poi_hospital": 7
       },
-      "collected_at": "2026-12-27T11:20:08.240013+00:00",
+      "collected_at": "2026-12-28T13:15:56.269962+00:00",
       "geocoding": {
         "label": "Bayonne",
         "latitude": 43.488544,
@@ -2588,7 +3160,18 @@
         "score": 0.9536536363636362,
         "insee_code": "64102"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "64102",
+        "commune": "BAYONNE",
+        "total_risks": 5,
+        "risks": [
+          "Inondation",
+          "Par ruissellement et coulée de boue",
+          "Par une crue à débordement lent de cours d'eau",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Bayonne",
         "measurements": {}
@@ -2616,7 +3199,7 @@
         "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
         "retained": true,
         "refresh_status": "failed",
-        "last_attempt_at": "2026-12-27T11:20:08.190506+00:00"
+        "last_attempt_at": "2026-12-28T13:15:56.232882+00:00"
       },
       "dvf": {
         "commune": "Bayonne",
@@ -2644,12 +3227,12 @@
     },
     "74010": {
       "snapshot": {
-        "updated_at": "2026-12-27T11:20:20.738769+00:00",
+        "updated_at": "2026-12-28T13:16:09.65273+00:00",
         "latitude": 45.901584,
         "longitude": 6.125296,
         "avg_price_m2": 5484.69,
         "total_transactions": 230,
-        "risks_count": null,
+        "risks_count": 14,
         "air_quality_score": null,
         "poi_sport": 14,
         "poi_park": 105,
@@ -2659,7 +3242,7 @@
         "poi_restaurant": 297,
         "poi_hospital": 2
       },
-      "collected_at": "2026-12-27T11:20:20.738769+00:00",
+      "collected_at": "2026-12-28T13:16:09.652730+00:00",
       "geocoding": {
         "label": "Annecy",
         "latitude": 45.901584,
@@ -2669,7 +3252,27 @@
         "score": 0.9576945454545454,
         "insee_code": "74010"
       },
-      "risks": null,
+      "risks": {
+        "code_insee": "74010",
+        "commune": "ANNECY",
+        "total_risks": 14,
+        "risks": [
+          "Eboulement ou chutes de pierres et de blocs",
+          "Effet de surpression",
+          "Engins de guerre",
+          "Glissement de terrain",
+          "Inondation",
+          "Mouvement de terrain",
+          "Par lave torrentielle (torrent et talweg)",
+          "Par remontées de nappes naturelles",
+          "Par ruissellement et coulée de boue",
+          "Par une crue torrentielle ou à montée rapide de cours d'eau",
+          "Radon",
+          "Risque industriel",
+          "Séisme",
+          "Transport de marchandises dangereuses"
+        ]
+      },
       "air": {
         "city": "Annecy",
         "measurements": {}
@@ -2692,9 +3295,9 @@
         "area_id": 3606791758,
         "method": "osm-commune-nwr-count-v1",
         "source": "https://www.openstreetmap.org/relation/6791758",
-        "collected_at": "2026-12-27T11:20:18.436680+00:00",
-        "source_timestamp": "2026-12-27T11:18:06Z",
-        "api_endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+        "collected_at": "2026-12-28T13:16:07.214040+00:00",
+        "source_timestamp": "2026-12-28T13:14:55Z",
+        "api_endpoint": "https://overpass.private.coffee/api/interpreter"
       },
       "dvf": {
         "commune": "Annecy",
